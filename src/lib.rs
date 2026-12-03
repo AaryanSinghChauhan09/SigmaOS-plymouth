@@ -1,5 +1,5 @@
-// SPDX-License-Identifier: Apache-2.0
-//! SigmaOS-plymouth — SigmaOS plymouth component inspired by Linux Mint / Omarchy / Arch Linux.
+// SPDX-License-Identifier: GPL-3.0-or-later
+//! SigmaOS-plymouth — SigmaOS plymouth component SigmaOS-native component
 //!
 //! Ordered execution plan: validated steps executed fail-fast, first error aborts.
 //! Principles: single responsibility, fail-fast, defensive programming,
