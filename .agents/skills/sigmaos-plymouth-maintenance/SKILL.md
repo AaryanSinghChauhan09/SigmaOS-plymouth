@@ -1,6 +1,6 @@
 ---
 name: sigmaos-plymouth-maintenance
-description: Maintain SigmaOS-plymouth (system): Boot splash / plymouth theme manager
+description: "Maintain SigmaOS-plymouth (system): Boot splash / plymouth theme manager"
 ---
 
 # SigmaOS-plymouth Maintenance & Parity Skill
