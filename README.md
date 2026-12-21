@@ -5,6 +5,12 @@
 - **Implementation:** Rust crate — 2 source file(s), ~204 non-empty LOC
 - **Tests:** `tests/` present
 
+## Status
+
+**consolidated** — consolidated into `SigmaOS-theme-manager`
+
+Generated scaffold stub (Plan/AssetRegistry placeholder); working implementation already exists in SigmaOS-theme-manager. Repo archived (reversible via unarchive).
+
 ## Next milestone
 
 Hardware and runtime integration
