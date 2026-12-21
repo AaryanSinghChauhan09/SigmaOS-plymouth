@@ -19,18 +19,18 @@ Use this skill whenever modifying `SigmaOS-plymouth` code, tests, manifests, or 
 | **Category** | Utilities |
 | **Language** | unknown |
 | **License** | GPL-3.0-or-later |
-| **Tier** | Not recorded |
+| **Tier** | Tier 2 |
 | **Provides** | None declared |
 | **Depends on** | None declared |
 
 ## 2. Current Status
 
-- **Working State:** Not recorded
-- **Maturity:** Not recorded
-- **Test Evidence:** Not recorded
-- **Next Milestone:** Not recorded
-- **CI Workflows:** Not recorded
-- **Git State:** Not recorded
+- **Working State:** Implemented — see STATUS.md
+- **Maturity:** Implemented
+- **Test Evidence:** 5 tests (4 unit + 1 integration) passing with cargo test --offline
+- **Next Milestone:** Hardware and runtime integration
+- **CI Workflows:** ci.yml
+- **Git State:** `main` @ c8b790e; uncommitted changes present
 
 ## 3. Rules & Guidelines
 
