@@ -11,8 +11,8 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** Rust — 3 source file(s), ~214 LOC + 1 shell script(s), ~78 LOC
 - **Language:** rust · **Maturity:** Consolidated
 - **Tests:** `tests/` present · **CI workflows:** 1
-- **Last commit:** fix: define root before repo_of so check resolves deps under set -u (2026-12-22)
-- **Working tree:** 1 uncommitted change(s)
+- **Last commit:** chore(manifest): rename upstream_inspirations to canonical upstream field (2026-12-23)
+- **Working tree:** clean
 
 ## Connection status
 
