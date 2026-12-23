@@ -5,7 +5,7 @@ description = "Boot splash / plymouth theme manager"
 language = "rust"
 license = "GPL-3.0-or-later"
 contracts = ['plymouth-splash', 'drm-kms-splash', 'passphrase-prompt-shim']
-upstream_inspirations = ['https://github.com/linuxmint/plymouth']
+upstream = ["https://github.com/linuxmint/plymouth"]
 [maturity]
 status = "Consolidated"
 test_evidence = "5 tests (4 unit + 1 integration) passing with cargo test --offline"
